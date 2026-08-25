@@ -1,0 +1,81 @@
+{
+  "topic": "RAG (Retrieval-Augmented Generation)",
+  "final_passed": true,
+  "total_attempts": 2,
+  "attempts": [
+    {
+      "attempt": 0,
+      "lesson": "# What is RAG (Retrieval-Augmented Generation)?\n\nImagine taking a hard exam. If you answer only from your memory, you might forget facts or give wrong answers. But what if the teacher allows you to open a textbook, find the correct page, and then write your answer? You will get a much better score! \n\nArtificial Intelligence (AI) faces a similar issue. Standard AI tries to answer every question from its memory. Sometimes, its memory is old or wrong. RAG is a technique that gives AI an \"open book\" so it can give correct answers.\n\n---\n\n## What is RAG?\n\n**RAG** stands for **Retrieval-Augmented Generation**. Let us break down these three words:\n\n*   **Retrieval**: Finding and pulling out the correct information from a document or a computer file (like searching for a book in a library).\n*   **Augmented**: Added to or made stronger.\n*   **Generation**: Writing or creating a response.\n\nIn simple words, RAG is a process where an AI first **searches** for real facts, **adds** those facts to your question, and then **writes** a clear answer.\n\n---\n\n## Why Do We Need RAG?\n\nWhen an AI answers a question, it relies on information it learned in the past. This causes two big problems:\n\n1.  **Old Information**: The AI does not know about facts updated today or private company data.\n2.  **Making Up Lies**: Sometimes, an AI confidently gives a completely wrong answer. In AI, making up fake facts is called **hallucination**.\n\nRAG solves these problems. It forces the AI to look at real, fresh documents before it speaks.\n\n---\n\n## How RAG Works: Step-by-Step\n\nLet us see how RAG works with an example. Imagine a company worker asking an AI about office rules.\n\n### Step 1: The Question\nThe worker types: *\"How many sick leaves do I get this year?\"*\n\n### Step 2: Retrieval (Searching)\nThe RAG system does not ask the AI yet. Instead, it searches the company\u2019s private document folder. A **database** (a digital box for storing files) holds the official 2024 policy paper. The system finds the exact page about sick leaves.\n\n### Step 3: Augmentation (Combining)\nThe system combines the user's question with the page it just found. \nIt creates a new message for the AI: \n> *\"Use this official document: 'Employees get 10 sick leaves in 2024.' Now answer this",
+      "checkpoints": [
+        {
+          "id": "accurate_grounded",
+          "pass": true,
+          "reason": "All factual statements about RAG, retrieval, hallucination, and standard AI limitations are accurate."
+        },
+        {
+          "id": "beginner_friendly_language",
+          "pass": true,
+          "reason": "The sentences are short, clear, and easy to follow for a beginner with limited English vocabulary."
+        },
+        {
+          "id": "teaches_by_example",
+          "pass": true,
+          "reason": "The lesson uses both an open-book exam analogy and a concrete scenario about checking company sick leave policies."
+        },
+        {
+          "id": "no_unexplained_jargon",
+          "pass": true,
+          "reason": "Technical terms like 'hallucination' and 'database' are explained in plain, clear language when first introduced."
+        },
+        {
+          "id": "covers_key_points",
+          "pass": false,
+          "reason": "The lesson cuts off during Step 3 and misses Step 4 (Generation), failing to show how the AI actually generates the final answer."
+        },
+        {
+          "id": "coherent_teaching_flow",
+          "pass": false,
+          "reason": "The lesson ends abruptly mid-sentence at Step 3 without finishing the step-by-step flow or offering a concluding recap."
+        }
+      ],
+      "overall_pass": false
+    },
+    {
+      "attempt": 1,
+      "lesson": "# Understanding RAG (Retrieval-Augmented Generation)\n\nImagine taking a difficult exam. You could try to answer every question from your memory alone. But if your memory is old, you might give wrong answers. Now, imagine the teacher lets you open a fresh reference book during the test. You can look up the exact facts before writing your answer. \n\nThis \"open-book\" method is how **RAG** helps Artificial Intelligence (AI).\n\n---\n\n## What is RAG?\n\n**RAG** stands for **Retrieval-Augmented Generation**. \n\nLet us break down these three big words into simple terms:\n\n* **Retrieval:** Finding and getting the right information from a collection of documents.\n* **Augmented:** Adding extra information to make something better.\n* **Generation:** Writing or creating a text response.\n\nNormally, an AI writes answers using only what it learned in the past. This can lead to mistakes or outdated facts. RAG is a technique where the AI searches a trusted set of documents *first*, gets the right facts, and then uses those facts to write a correct answer.\n\n---\n\n## How RAG Works: Step-by-Step Example\n\nLet us see how RAG works in real life. \n\n**The Example:** Imagine you work at a company called *Sun Medical*. A customer asks an AI chatbot: *\"What is the leave policy for Sun Medical employees?\"*\n\nHere is how the RAG system finds and delivers the correct answer:\n\n### Step 1: The User Asks a Question\nThe customer types their question into the chatbot: *\"What is the leave policy for Sun Medical employees?\"*\n\n### Step 2: Retrieval (Finding the Facts)\nThe AI does not answer immediately from its memory. Instead, a search tool quickly scans *Sun Medical\u2019s* private document folder. It finds the exact page titled \"Employee Leave Policy 2024.\" This step is called **Retrieval**.\n\n### Step 3: Augmentation (Combining Question and Facts)\nThe system takes the user's original question and attaches the exact text found from the document. It creates a complete bundle of information:\n* *Question:* What is the leave policy for Sun Medical employees?\n* *Attached Fact:* \"Employees get 15 days of paid leave every year.\"\n\nCombining the question with the retrieved fact is called **Augmentation**.\n\n### Step 4: Generation (Writing the Final Answer)\nFinally, the AI reads the combined bundle. It uses the attached fact to write a polite and clear sentence: *\"Sun Medical employees receive 15 days of paid leave every year.\"* \n\nThis final writing step is called **Generation**.\n\n---\n\n## Short Recap\n\n* **The Problem:** Standard AI can make mistakes because it relies only on past memory.\n* **The Solution:** **RAG** lets the AI search external documents for true facts before answering.\n* **The 3-Step Process:**\n  1. **Retrieve:** Find the correct fact from a document.\n  2. **Augment:** Add that fact to the user's question.\n  3. **Generate:** Write the final answer using the clear fact.\n* **Why it matters:** RAG helps businesses build AI systems that give accurate, up-to-date, and trustworthy answers.",
+      "checkpoints": [
+        {
+          "id": "accurate_grounded",
+          "pass": true,
+          "reason": "The conceptual explanation of Retrieval-Augmented Generation and its three distinct phases is accurate and standard."
+        },
+        {
+          "id": "beginner_friendly_language",
+          "pass": true,
+          "reason": "Sentences are short, active, and direct, making it easy to read on the first pass for a beginner with limited English vocabulary."
+        },
+        {
+          "id": "teaches_by_example",
+          "pass": true,
+          "reason": "The lesson uses a relatable open-book exam analogy alongside a concrete step-by-step workplace scenario about employee leave policy."
+        },
+        {
+          "id": "no_unexplained_jargon",
+          "pass": true,
+          "reason": "All key technical terms (Retrieval, Augmented, Generation) are defined immediately in simple terms, avoiding advanced jargon like vectors or embeddings."
+        },
+        {
+          "id": "covers_key_points",
+          "pass": true,
+          "reason": "The lesson thoroughly explains what RAG is, why it solves the problem of incorrect/outdated AI answers, and how it works conceptually."
+        },
+        {
+          "id": "coherent_teaching_flow",
+          "pass": true,
+          "reason": "The structure smoothly progresses from an intuitive analogy to formal definitions, a concrete step-by-step workflow, and a quick summary."
+        }
+      ],
+      "overall_pass": true
+    }
+  ]
+}

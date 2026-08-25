@@ -1,0 +1,35 @@
+{
+  "checkpoints": [
+    {
+      "id": "accurate_grounded",
+      "pass": true,
+      "reason": "Retrieval, vector storage, context injection, and grounded generation are all described correctly with no invented facts."
+    },
+    {
+      "id": "beginner_friendly_language",
+      "pass": true,
+      "reason": "Sentences are short and plain (e.g. 'Retrieval means fetching the right information'), matching the target reader's vocabulary level."
+    },
+    {
+      "id": "teaches_by_example",
+      "pass": true,
+      "reason": "Uses the open-book exam analogy and a concrete company leave-policy walkthrough to make the abstract pipeline tangible."
+    },
+    {
+      "id": "no_unexplained_jargon",
+      "pass": true,
+      "reason": "Every technical term (hallucination, retrieval, vector database, context) is defined in plain words at first use."
+    },
+    {
+      "id": "covers_key_points",
+      "pass": true,
+      "reason": "Clearly covers what RAG is, why it matters (fixing hallucination/stale knowledge), and how it works step by step."
+    },
+    {
+      "id": "coherent_teaching_flow",
+      "pass": true,
+      "reason": "Builds in order: why it matters -> what it is -> how it works with example -> recap, with no forward references to undefined terms."
+    }
+  ],
+  "overall_pass": true
+}

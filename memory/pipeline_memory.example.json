@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "topic": "Introduction to RAG (Retrieval-Augmented Generation)",
+      "timestamp": "2026-08-25T12:00:00+00:00",
+      "attempts": 2,
+      "final_passed": true,
+      "failed_checkpoints_by_attempt": [
+        ["beginner_friendly_language", "teaches_by_example", "no_unexplained_jargon"],
+        []
+      ]
+    }
+  ]
+}

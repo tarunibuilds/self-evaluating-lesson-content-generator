@@ -1,0 +1,35 @@
+{
+  "checkpoints": [
+    {
+      "id": "accurate_grounded",
+      "pass": true,
+      "reason": "The description of retrieval, embeddings, and context injection is technically correct."
+    },
+    {
+      "id": "beginner_friendly_language",
+      "pass": false,
+      "reason": "Sentences like 'produce outputs that are grounded in an external corpus rather than relying solely on parametric knowledge' use dense academic phrasing a first-time learner with limited English vocabulary cannot parse."
+    },
+    {
+      "id": "teaches_by_example",
+      "pass": false,
+      "reason": "The lesson stays fully abstract; there is no concrete scenario or analogy (e.g. an open-book exam, a librarian fetching a book) that makes retrieval-then-generate tangible."
+    },
+    {
+      "id": "no_unexplained_jargon",
+      "pass": false,
+      "reason": "Terms 'parametric knowledge', 'embedding', 'vector database', 'inference time', and 'top-k' are used with no plain-language explanation at first use."
+    },
+    {
+      "id": "covers_key_points",
+      "pass": true,
+      "reason": "The lesson does state what RAG is, why it matters (hallucination, stale knowledge), and how it works step by step."
+    },
+    {
+      "id": "coherent_teaching_flow",
+      "pass": true,
+      "reason": "Structure follows what -> why -> how -> recap in a logical order."
+    }
+  ],
+  "overall_pass": false
+}

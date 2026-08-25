@@ -1,0 +1,81 @@
+{
+  "topic": "Introduction to RAG (Retrieval-Augmented Generation)",
+  "final_passed": true,
+  "total_attempts": 2,
+  "attempts": [
+    {
+      "attempt": 0,
+      "lesson": "# Introduction to RAG\n\n## What is RAG?\n\nRAG stands for Retrieval-Augmented Generation. It is an architecture that combines a retriever with a generative language model to produce outputs that are grounded in an external corpus rather than relying solely on parametric knowledge.\n\n## Why RAG matters\n\nLarge language models are prone to hallucination, and their knowledge is frozen at their training cutoff. RAG mitigates both issues by injecting relevant context into the prompt at inference time, retrieved from a vector database using embedding similarity search.\n\n## How RAG works\n\n1. The user's query is converted into an embedding using an embedding model.\n2. This embedding is used to perform a similarity search against a vector database that stores chunks of the corpus as vectors.\n3. The top-k most relevant chunks are retrieved and inserted into the context window along with the original query.\n4. The LLM generates a response conditioned on this augmented context.\n\nThis pipeline allows the model to cite up-to-date, domain-specific information without retraining.\n\n## Recap\n\nRAG augments generation with retrieval, reducing hallucination and knowledge staleness by grounding outputs in an external corpus via vector similarity search.\n",
+      "checkpoints": [
+        {
+          "id": "accurate_grounded",
+          "pass": true,
+          "reason": "The description of retrieval, embeddings, and context injection is technically correct."
+        },
+        {
+          "id": "beginner_friendly_language",
+          "pass": false,
+          "reason": "Sentences like 'produce outputs that are grounded in an external corpus rather than relying solely on parametric knowledge' use dense academic phrasing a first-time learner with limited English vocabulary cannot parse."
+        },
+        {
+          "id": "teaches_by_example",
+          "pass": false,
+          "reason": "The lesson stays fully abstract; there is no concrete scenario or analogy (e.g. an open-book exam, a librarian fetching a book) that makes retrieval-then-generate tangible."
+        },
+        {
+          "id": "no_unexplained_jargon",
+          "pass": false,
+          "reason": "Terms 'parametric knowledge', 'embedding', 'vector database', 'inference time', and 'top-k' are used with no plain-language explanation at first use."
+        },
+        {
+          "id": "covers_key_points",
+          "pass": true,
+          "reason": "The lesson does state what RAG is, why it matters (hallucination, stale knowledge), and how it works step by step."
+        },
+        {
+          "id": "coherent_teaching_flow",
+          "pass": true,
+          "reason": "Structure follows what -> why -> how -> recap in a logical order."
+        }
+      ],
+      "overall_pass": false
+    },
+    {
+      "attempt": 1,
+      "lesson": "# Introduction to RAG (Retrieval-Augmented Generation)\n\n## Why this matters\n\nImagine you ask a very smart friend a question, but your friend has not read the news since last year. Your friend will still try to answer \u2014 but the answer might be old, or your friend might just guess. AI chatbots have the same problem. They learn from data up to a certain date, and after that, they don't know what's new. Sometimes they even guess an answer that sounds right but is wrong. This is called a **hallucination** \u2014 the AI makes up an answer instead of saying \"I don't know.\"\n\nRAG is one of the ways engineers fix this problem.\n\n## What is RAG?\n\nRAG stands for **Retrieval-Augmented Generation**. In simple words:\n- **Retrieval** means \"fetching the right information.\"\n- **Augmented** means \"adding extra help to.\"\n- **Generation** means \"the AI writing an answer.\"\n\nSo RAG means: before the AI writes an answer, it first goes and fetches useful information, and then uses that information to write a better answer.\n\nThink of it like an **open-book exam**. A student without RAG has to answer only from memory. A student *with* RAG is allowed to open the textbook, find the right page, and then write the answer using what they just read. RAG gives the AI the same open-book advantage.\n\n## How RAG works, step by step\n\nLet's say you ask an AI: \"What is our company's leave policy?\"\n\n1. **Store the knowledge first.** Before any question is asked, all the company's documents (like the HR handbook) are broken into small chunks and saved in a special storage system called a **vector database**. Think of it as a very well-organized library, where similar topics are placed near each other so they are easy to find later.\n\n2. **Find the right chunk.** When you ask your question, the system searches this \"library\" and pulls out the chunks that are most related to your question \u2014 for example, the exact paragraph about leave policy.\n\n3. **Hand it to the AI.** That paragraph is placed together with your question and given to the AI as extra context, almost like handing the AI a sticky note that says \"read this before you answer.\"\n\n4. **Get a grounded answer.** Now the AI writes its answer using both what it already knows AND the fresh information it was just given. This makes the answer more accurate and up-to-date.\n\n## Recap\n\nRAG helps an AI answer questions using real, current information instead of only guessing from memory. It works like an open-book exam: first find the right information (retrieval), then let the AI write the answer using that information (generation). This is why RAG is one of the most useful tools for building AI systems that need to be accurate and up to date.\n",
+      "checkpoints": [
+        {
+          "id": "accurate_grounded",
+          "pass": true,
+          "reason": "Retrieval, vector storage, context injection, and grounded generation are all described correctly with no invented facts."
+        },
+        {
+          "id": "beginner_friendly_language",
+          "pass": true,
+          "reason": "Sentences are short and plain (e.g. 'Retrieval means fetching the right information'), matching the target reader's vocabulary level."
+        },
+        {
+          "id": "teaches_by_example",
+          "pass": true,
+          "reason": "Uses the open-book exam analogy and a concrete company leave-policy walkthrough to make the abstract pipeline tangible."
+        },
+        {
+          "id": "no_unexplained_jargon",
+          "pass": true,
+          "reason": "Every technical term (hallucination, retrieval, vector database, context) is defined in plain words at first use."
+        },
+        {
+          "id": "covers_key_points",
+          "pass": true,
+          "reason": "Clearly covers what RAG is, why it matters (fixing hallucination/stale knowledge), and how it works step by step."
+        },
+        {
+          "id": "coherent_teaching_flow",
+          "pass": true,
+          "reason": "Builds in order: why it matters -> what it is -> how it works with example -> recap, with no forward references to undefined terms."
+        }
+      ],
+      "overall_pass": true
+    }
+  ]
+}
